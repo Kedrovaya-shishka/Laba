@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laba", "Laba\Laba.csproj", "{E40317BA-7E82-4B6F-9D38-9FE857777B77}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laba3.2", "Laba3.2\Laba3.2.csproj", "{B3503285-5D16-4463-97B4-08EFF789F42C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E40317BA-7E82-4B6F-9D38-9FE857777B77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E40317BA-7E82-4B6F-9D38-9FE857777B77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E40317BA-7E82-4B6F-9D38-9FE857777B77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E40317BA-7E82-4B6F-9D38-9FE857777B77}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3503285-5D16-4463-97B4-08EFF789F42C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3503285-5D16-4463-97B4-08EFF789F42C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3503285-5D16-4463-97B4-08EFF789F42C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3503285-5D16-4463-97B4-08EFF789F42C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A3107B95-EDF9-4541-90C7-28DA5BFF39F4}
+	EndGlobalSection
+EndGlobal
